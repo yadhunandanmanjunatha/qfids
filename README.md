@@ -196,4 +196,10 @@ qfids/
 ```
 
 ---
+## References 
 
+- Bennett, C. H. & Brassard, G. (1984). "Quantum cryptography: Public key distribution and coin tossing." *Proceedings of IEEE International Conference on Computers, Systems and Signal Processing*, 175-179.
+- Bennett, C. H., Brassard, G., & Mermin, N. D. (1992). "Quantum cryptography without Bell's theorem." *Physical Review Letters*, 68(5), 557.
+- Sharafaldin, I., Lashkari, A. H., & Ghorbani, A. A. (2018). "Toward generating a new intrusion detection dataset and intrusion traffic characterization." *4th International Conference on Information Systems Security and Privacy*.
+- Excelitas Technologies. SPCM-AQRH single-photon counting module datasheet (real device parameters used in DATASET mode).
+- Symul, T., Assad, S. M., & Lam, P. K. (2011). "Real time demonstration of high bitrate quantum random number generation with coherent laser light." *Applied Physics Letters*, 98(23). (ANU QRNG reference.)
